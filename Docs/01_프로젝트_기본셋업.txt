@@ -1,0 +1,32 @@
+============================================
+ Project Hyrule - 01. 프로젝트 기본 셋업
+============================================
+
+■ 태그 설정 (Edit > Project Settings > Tags and Layers)
+  - Tags에 추가: "Player", "Enemy"
+  - Layers에 추가: "Enemy" (User Layer 6 등)
+
+■ Player 오브젝트
+  1. Hierarchy > 2D Object > Sprites > Square 생성
+  2. 이름: "Player"
+  3. Tag: "Player"
+  4. 컴포넌트:
+     - Rigidbody2D
+         → Gravity Scale = 0
+         → Constraints > Freeze Rotation Z 체크
+     - Box Collider 2D
+     - PlayerController (Scripts 폴더에서 드래그)
+         → Enemy Layer 필드 = "Enemy" 선택
+
+■ Slime (적) 오브젝트
+  1. Hierarchy > 2D Object > Sprites > Circle 생성
+  2. 이름: "Slime"
+  3. Tag: "Enemy"
+  4. Layer: "Enemy"
+  5. Sprite Renderer > Color를 빨간색으로 변경
+  6. 컴포넌트:
+     - Rigidbody2D
+         → Gravity Scale = 0
+         → Constraints > Freeze Rotation Z 체크
+     - Circle Collider 2D
+     - EnemySlime (Scripts 폴더에서 드래그)
